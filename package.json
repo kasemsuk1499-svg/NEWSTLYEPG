@@ -1,0 +1,1 @@
+{"name":"newstlyepg","private":true,"version":"1.0.0","description":"NewStylePG storefront and protected administration","type":"module","engines":{"node":">=24"},"scripts":{"start":"node server.mjs","test":"node --test test/*.test.mjs","backup":"node scripts/backup.mjs"}}

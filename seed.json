@@ -1,0 +1,276 @@
+{
+  "products": [
+    {
+      "id": "polo",
+      "name": "เสื้อโปโล",
+      "badge": "ขั้นต่ำ 12 ตัว",
+      "min": 12,
+      "image": "gallery-0-2.webp",
+      "description": "เสื้อบริษัท เสื้อพนักงาน และเสื้อทีม พร้อมปักโลโก้ได้",
+      "details": [
+        "เลือกเนื้อผ้า ปก สาบ และแขนเสื้อได้ตามแบบ",
+        "สั่งจำนวนมากสามารถเลือกทอและย้อมสีผ้าเฉพาะองค์กรได้"
+      ],
+      "colors": [
+        "polo-ref-3.webp",
+        "polo-ref-4.webp",
+        "polo-ref-5.webp",
+        "polo-ref-6.webp"
+      ],
+      "sizes": [
+        "polo-ref-7.webp",
+        "polo-ref-8.webp"
+      ],
+      "fabrics": [
+        "polo-fabric-12.webp",
+        "polo-fabric-13.webp",
+        "polo-fabric-14.webp",
+        "polo-fabric-15.webp",
+        "polo-fabric-16.webp"
+      ],
+      "work": [
+        "polo.webp",
+        "polo-2.webp",
+        "gallery-0-0.webp",
+        "gallery-0-1.webp",
+        "gallery-0-2.webp",
+        "gallery-0-3.webp"
+      ],
+      "more": "https://drive.google.com/drive/folders/1jZBvsrF1LBPCLYKiXiDdhFtuaGlZ6BuO"
+    },
+    {
+      "id": "tee",
+      "name": "เสื้อ T-shirt",
+      "badge": "ขั้นต่ำ 30 ตัว",
+      "min": 30,
+      "image": "gallery-1-2.webp",
+      "description": "เสื้อยืดคอกลม คอวี เลือกสีและคละไซซ์ได้",
+      "details": [
+        "เนื้อผ้า Cotton 100% มีสีให้เลือกหลายแบบ",
+        "สั่ง 100 ตัวขึ้นไป ฟรีสกรีน 1 สี 1 ตำแหน่ง"
+      ],
+      "colors": [
+        "tee-ref-1.webp",
+        "tee-ref-2.webp"
+      ],
+      "sizes": [
+        "tee-ref-3.webp",
+        "tee-ref-4.webp"
+      ],
+      "fabrics": [],
+      "work": [
+        "tee.webp",
+        "tee-2.webp",
+        "gallery-1-0.webp",
+        "gallery-1-1.webp"
+      ],
+      "more": "https://drive.google.com/drive/folders/1dp5c8mt11Dly9MG8XlPZLZdMsDrhYQ6l?usp=sharing"
+    },
+    {
+      "id": "uniform",
+      "name": "เสื้อยูนิฟอร์ม",
+      "badge": "สั่งผลิตตามแบบ",
+      "min": 1,
+      "image": "gallery-4-1.webp",
+      "description": "เสื้อช็อปและเสื้อสำหรับหน่วยงาน พร้อมงานปัก",
+      "details": [
+        "เลือกเนื้อผ้าและรูปแบบตามต้องการ มีเสื้อสำเร็จรูปสำหรับออเดอร์จำนวนน้อย",
+        "20 ตัวขึ้นไป ฟรีค่าบล็อกปัก; 100 ตัวขึ้นไป ฟรีปักอก 1 ตำแหน่ง",
+        "มีบริการปักชื่อและปักอาร์ม"
+      ],
+      "colors": [
+        "uniform-ref-1.webp"
+      ],
+      "sizes": [
+        "uniform-ref-2.webp"
+      ],
+      "fabrics": [],
+      "work": [
+        "uniform.webp",
+        "gallery-4-0.webp",
+        "gallery-4-1.webp",
+        "gallery-4-2.webp"
+      ],
+      "more": "https://drive.google.com/drive/folders/11LDzFsFjmNjqGQFwOSelBDjGY7aQP2Nn?usp=sharing"
+    },
+    {
+      "id": "sport",
+      "name": "เสื้อกีฬา / เสื้อทีม",
+      "badge": "ขั้นต่ำ 20 ตัว",
+      "min": 20,
+      "image": "gallery-2-5.webp",
+      "description": "เสื้อกีฬา เสื้อวิ่ง และพิมพ์ลายทั้งตัวแบบซับลิมิชั่น",
+      "details": [
+        "ออกแบบลายเสื้อเฉพาะทีมได้",
+        "มีเนื้อผ้าหลากหลายสำหรับงานกีฬา"
+      ],
+      "colors": [
+        "sport-ref-1.webp"
+      ],
+      "sizes": [
+        "sport-ref-2.webp",
+        "sport-ref-3.webp"
+      ],
+      "fabrics": [],
+      "work": [
+        "sport.webp",
+        "sport-2.webp",
+        "gallery-2-0.webp",
+        "gallery-2-1.webp"
+      ],
+      "more": "https://drive.google.com/drive/folders/1suWo1OjOCfssohUmH_AWKkNMaHhLEp2i?usp=sharing"
+    }
+  ],
+  "gallery": [
+    {
+      "group": 0,
+      "src": "gallery-0-0.webp",
+      "label": "เสื้อโปโล"
+    },
+    {
+      "group": 1,
+      "src": "gallery-1-0.webp",
+      "label": "เสื้อ T-shirt"
+    },
+    {
+      "group": 4,
+      "src": "gallery-4-0.webp",
+      "label": "เสื้อยูนิฟอร์ม"
+    },
+    {
+      "group": 2,
+      "src": "gallery-2-0.webp",
+      "label": "เสื้อกีฬา / พิมพ์ลาย"
+    },
+    {
+      "group": 3,
+      "src": "gallery-3-0.webp",
+      "label": "งานปัก / สกรีน"
+    },
+    {
+      "group": 0,
+      "src": "gallery-0-1.webp",
+      "label": "เสื้อโปโล"
+    },
+    {
+      "group": 1,
+      "src": "gallery-1-1.webp",
+      "label": "เสื้อ T-shirt"
+    },
+    {
+      "group": 4,
+      "src": "gallery-4-1.webp",
+      "label": "เสื้อยูนิฟอร์ม"
+    },
+    {
+      "group": 2,
+      "src": "gallery-2-1.webp",
+      "label": "เสื้อกีฬา / พิมพ์ลาย"
+    },
+    {
+      "group": 3,
+      "src": "gallery-3-1.webp",
+      "label": "งานปัก / สกรีน"
+    },
+    {
+      "group": 0,
+      "src": "gallery-0-2.webp",
+      "label": "เสื้อโปโล"
+    },
+    {
+      "group": 1,
+      "src": "gallery-1-2.webp",
+      "label": "เสื้อ T-shirt"
+    },
+    {
+      "group": 4,
+      "src": "gallery-4-2.webp",
+      "label": "เสื้อยูนิฟอร์ม"
+    },
+    {
+      "group": 2,
+      "src": "gallery-2-2.webp",
+      "label": "เสื้อกีฬา / พิมพ์ลาย"
+    },
+    {
+      "group": 3,
+      "src": "gallery-3-2.webp",
+      "label": "งานปัก / สกรีน"
+    },
+    {
+      "group": 0,
+      "src": "gallery-0-3.webp",
+      "label": "เสื้อโปโล"
+    },
+    {
+      "group": 1,
+      "src": "gallery-1-3.webp",
+      "label": "เสื้อ T-shirt"
+    },
+    {
+      "group": 4,
+      "src": "gallery-4-3.webp",
+      "label": "เสื้อยูนิฟอร์ม"
+    },
+    {
+      "group": 2,
+      "src": "gallery-2-3.webp",
+      "label": "เสื้อกีฬา / พิมพ์ลาย"
+    },
+    {
+      "group": 3,
+      "src": "gallery-3-3.webp",
+      "label": "งานปัก / สกรีน"
+    },
+    {
+      "group": 0,
+      "src": "gallery-0-4.webp",
+      "label": "เสื้อโปโล"
+    },
+    {
+      "group": 1,
+      "src": "gallery-1-4.webp",
+      "label": "เสื้อ T-shirt"
+    },
+    {
+      "group": 4,
+      "src": "gallery-4-4.webp",
+      "label": "เสื้อยูนิฟอร์ม"
+    },
+    {
+      "group": 2,
+      "src": "gallery-2-4.webp",
+      "label": "เสื้อกีฬา / พิมพ์ลาย"
+    },
+    {
+      "group": 3,
+      "src": "gallery-3-4.webp",
+      "label": "งานปัก / สกรีน"
+    },
+    {
+      "group": 0,
+      "src": "gallery-0-5.webp",
+      "label": "เสื้อโปโล"
+    },
+    {
+      "group": 1,
+      "src": "gallery-1-5.webp",
+      "label": "เสื้อ T-shirt"
+    },
+    {
+      "group": 4,
+      "src": "gallery-4-5.webp",
+      "label": "เสื้อยูนิฟอร์ม"
+    },
+    {
+      "group": 2,
+      "src": "gallery-2-5.webp",
+      "label": "เสื้อกีฬา / พิมพ์ลาย"
+    },
+    {
+      "group": 3,
+      "src": "gallery-3-5.webp",
+      "label": "งานปัก / สกรีน"
+    }
+  ]
+}
